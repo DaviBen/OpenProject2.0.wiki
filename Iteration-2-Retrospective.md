@@ -17,6 +17,6 @@ Benjamin Davies
 - Implement compare loading
 - Update comparison code
 
-In more detail of how the iteration worked well. Lewis finished the design diagrams and provided the skeleton code quickly and remained helpful to other members when they required assistance with the skeleton code / design. Ben impliment many of the new features needed to update the application to a GUI version. Phong implemented a difficult click & drag functionality and squashed bugs raised by other members. Code was completed quickly.
+In more detail of how the iteration worked well. Lewis finished the design diagrams and provided the skeleton code quickly and remained helpful to other members when they required assistance with the skeleton code / design. Ben implemented many of the new features needed to update the application to a GUI version. Phong implemented a difficult click & drag functionality and squashed bugs raised by other members. Code was completed quickly.
 
 Communication was good. In this iteration our use of Trello has defiantly improved as many new cards were created an assigned to represent tasks.
